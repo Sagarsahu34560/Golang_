@@ -2,16 +2,18 @@ package main
 
 import "fmt"
 
-//################################################################
+// ################################################################
 // // 1. Basic function
 // /*
 // Syntax:
-// func FunctionName() {
-// 	code to be executed
-// }
+//
+//	func FunctionName() {
+//		code to be executed
+//	}
+//
 // */
 func hello() {
-	fmt.Println("Hey there!!")
+	fmt.Println("Hey there, I am here!!")
 }
 
 func main() { // A function is called inside 'main()'
@@ -120,9 +122,7 @@ func main() { // A function is called inside 'main()'
 // 	fmt.Println("product:", p)
 // }
 
-
 // ################################################################
-
 
 // // Example 1
 // func addMultiply(a int, b int) (int, int) {
@@ -136,5 +136,3 @@ func main() { // A function is called inside 'main()'
 // 	s, p := addMultiply(4, 5)
 // 	fmt.Println("sum:", s, "product:", p)
 // }
-
-
